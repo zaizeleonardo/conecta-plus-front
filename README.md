@@ -72,7 +72,7 @@ Para desenvolvimento local, é possível utilizar a variável de ambiente:
 VITE_API_URL=http://localhost:8080
 ```
 
-Em produção, a aplicação utiliza a API publicada no Railway.
+Em produção, a aplicação utiliza a API publicada no Render.
 
 ## ▶️ Executando localmente
 
@@ -98,7 +98,9 @@ npm run build
 
 **Aplicação:** https://conecta-plus-front.vercel.app
 
-**API:** https://conecta-plus-api-production.up.railway.app
+**API:** https://conecta-plus-api.onrender.com
+
+**Documentação da API (Swagger):** https://conecta-plus-api.onrender.com/swagger-ui.html
 
 ## ✅ Validações realizadas
 
